@@ -3,3 +3,8 @@ lib/
 .artifacts/
 .env
 coverage/
+
+# local caches
+.dsh-dummy/
+.pnpm-home/
+.xdg-cache/

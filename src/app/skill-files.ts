@@ -21,7 +21,25 @@ function load(name: string) {
   if (!match) throw new Error(`Invalid packaged skill: ${path}`)
   return { name: match[1]!, description: match[2]!, content: match[3]!, path }
 }
-export const bundledSkills = { feishu: load('feishu'), github: load('github') }
+export const bundledSkills = {
+  feishu: load('feishu'),
+  github: load('github'),
+  'brainstorming': load('brainstorming'),
+  'writing-plans': load('writing-plans'),
+  'executing-plans': load('executing-plans'),
+  'test-driven-development': load('test-driven-development'),
+  'systematic-debugging': load('systematic-debugging'),
+  'verification-before-completion': load('verification-before-completion'),
+  'diagnosing-superpowers': load('diagnosing-superpowers'),
+  'dispatching-parallel-agents': load('dispatching-parallel-agents'),
+  'requesting-code-review': load('requesting-code-review'),
+  'receiving-code-review': load('receiving-code-review'),
+  'using-git-worktrees': load('using-git-worktrees'),
+  'finishing-a-development-branch': load('finishing-a-development-branch'),
+  'subagent-driven-development': load('subagent-driven-development'),
+  'writing-skills': load('writing-skills'),
+  'using-superpowers': load('using-superpowers'),
+}
 /**
  * Loads a built-in prompt file (`prompts/<name>.md`). Source `.md` files are written one sentence per line for
  * readable diffs; `promptFile` joins lines within each paragraph with spaces while keeping blank-line paragraph breaks.
